@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 469c24fdb3bd6431b92cc1465bd9166b, type: 3}
+  m_Name: RemoteConfigDataStoreAsset
+  m_EditorClassIdentifier: 
+  _rsKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"8f33ccc1-af72-4e2b-8b12-65ad6de544b4\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_banner_Android\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/6300978111\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"5acd0415-0740-4437-ba8e-af64da6db7d2\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_banner_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/2934735716\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"cc920b05-9bc5-44a0-8edc-9d1b6c47065b\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_Interstitial_Android\",\r\n     
+    \"type\": \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/1033173712\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"b638c288-0788-4c3d-b570-095d3ce07d34\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_Interstitial_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/4411468910\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"a6d193e2-ee00-4c03-9621-ebcf61139ba9\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_reword_Android\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/5224354917\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"1df2e0d1-e80e-4a32-88b9-70e41a596a28\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_reword_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/1712485313\"\r\n   
+    }\r\n  }\r\n]"
+  _rsLastCachedKeyList: "[\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"8f33ccc1-af72-4e2b-8b12-65ad6de544b4\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_banner_Android\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/6300978111\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"5acd0415-0740-4437-ba8e-af64da6db7d2\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_banner_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/2934735716\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"cc920b05-9bc5-44a0-8edc-9d1b6c47065b\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_Interstitial_Android\",\r\n     
+    \"type\": \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/1033173712\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"b638c288-0788-4c3d-b570-095d3ce07d34\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_Interstitial_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/4411468910\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"a6d193e2-ee00-4c03-9621-ebcf61139ba9\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_reword_Android\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/5224354917\"\r\n   
+    }\r\n  },\r\n  {\r\n    \"metadata\": {\r\n      \"entityId\": \"1df2e0d1-e80e-4a32-88b9-70e41a596a28\"\r\n   
+    },\r\n    \"rs\": {\r\n      \"key\": \"key_ad_reword_IOS\",\r\n      \"type\":
+    \"string\",\r\n      \"value\": \"ca-app-pub-3940256099942544/1712485313\"\r\n   
+    }\r\n  }\r\n]"
+  _environments: "[\r\n  {\r\n    \"projectId\": \"ad225389-5524-456a-bf24-a177f0dc1d22\",\r\n   
+    \"name\": \"production\",\r\n    \"id\": \"12089526-f082-45a0-8f5d-f221770f2086\",\r\n   
+    \"isDefault\": true,\r\n    \"createdAt\": \"2025-04-30T14:26:20Z\",\r\n    \"updatedAt\":
+    \"2025-04-30T14:26:20Z\"\r\n  }\r\n]"
